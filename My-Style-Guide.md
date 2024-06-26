@@ -1,77 +1,108 @@
-_Structure, Minimalism, Precision, Simplicity, Usability_
+### Structure
 
-## Structure
-* Text must be organized in a logical chunk having;
-> * Headings and sub-headings
-> * Paragraphs
-> * Sections
-> * Tables
-> * Bulleted lists
-> * Numbered lists
-* headings must ALWAYS be followed by some paragraph of text, most likely introducing the section and explaining what the reader will find in it.
-* headings don’t end with a period, colon, semicolon, etc. — exclamation or interrogation marks are acceptable, though.
-* do not use bold-formatted text for headings; use heading style instead.
-* do not write headings IN ALL CAPS — use normal text.
-* Always leave an empty line to separate paragraphs, list elements, headings, figures, code, etc.
-* words in the middle of a sentence shouldn’t start with a capital letter unless they are proper nouns.
-* There must be a clear distinction between tech and common English words.
-* The first time you mention a package, library, tool, function, etc., provide a hyperlink.
-* proper nouns and common English words are not tech words, and must NOT be in code style; names of variables, functions, classes, methods, packages, libraries, parameters, and the like MUST be.
-* sentences should start with a capital letter.
-* words in the middle of a sentence shouldn’t start with a capital letter unless they are proper nouns.
-* Add visuals (graphics, screenshots, diagrams, schemes, etc.)
-* When you show code, introduce it, explain it, and show what it does. The same applies to images; you cannot just post them for the reader to guess their meaning. All code and images must have an introduction and an explanation.
-* If you can omit words or phrases without changing the meaning, do so.
+**Logical Organization of Text**
 
-| Good | Bad  |
----|---
-| To receive the newsletter, enter your name and e-mail address | If you want to receive the newsletter to keep you informed, enter your name and current e-mail address. If you are not interested in receiving it, do not enter your name and e-mail address. |
+- **Headings and Sub-headings**
+  - Each section must begin with a heading followed by an introductory paragraph.
+  - Avoid ending headings with punctuation like periods, colons, or semicolons. Exclamation or interrogation marks are acceptable.
 
-* Do not put too much information into a single sentence. Split long sentences into shorter sentences or, if appropriate, use a list or table.
+- **Paragraphs**
+  - Ensure paragraphs are logically organized and separated by empty lines.
 
-| Good | Bad  |
----|---
-| Change your password to something only you know. To change your password, follow the instructions on the logon screen. | It is vital for security reasons to choose a password that only you know; if you do not know how to change your password, follow the steps in the instruction on the logon screen. |
+- **Sections**
+  - Use clear sections to divide different topics, each starting with a heading.
 
-* Positive formulations
+- **Tables**
+  - Utilize tables to present comparative information clearly.
 
-| Good | Bad  |
----|---
-| To receive the notification, enter your name. | Do not enter your name if you do not want to receive the quality notification.|
+- **Lists**
+  - Use bulleted lists for unordered items and numbered lists for ordered items.
 
-* Always describe who does what. Make it clear whether the user or the system performs an action.
+**Headings Guidelines**
+
+- Use heading styles instead of bold formatting.
+- Do not use ALL CAPS for headings; use normal text.
+- Always follow headings with a paragraph introducing the section.
+
+### Minimalism
+
+**Concise Writing**
+
+- **Omit Unnecessary Words**
+  - If a word or phrase can be removed without changing the meaning, do so.
+  
+- **Short Sentences**
+  - Avoid long sentences. Break them into shorter ones or use lists/tables if appropriate.
+
+**Examples**
 
 | Good | Bad  |
----|---
-| To receive the notification, enter your name. | Do not enter your name if you do not want to receive the quality notification.|
+|---|---|
+| To receive the newsletter, enter your name and e-mail address. | If you want to receive the newsletter to keep you informed, enter your name and current e-mail address. If you are not interested in receiving it, do not enter your name and e-mail address. |
+| Change your password to something only you know. Follow the instructions on the logon screen. | It is vital for security reasons to choose a password that only you know; if you do not know how to change your password, follow the steps in the instruction on the logon screen. |
 
-* “What” before “How” - to ensure that users understand the consequences of an action before they perform the action.
+### Precision
+
+**Clear Instructions**
+
+- **Positive Formulations**
+  - State actions positively to avoid confusion.
+
+**Examples**
 
 | Good | Bad  |
----|---
-| To permanently remove the text, choose Delete. | Choose Delete to remove the text permanently. |
+|---|---|
+| To receive the notification, enter your name. | Do not enter your name if you do not want to receive the quality notification. |
 
-* . Describe actions that occur in a chronological sequence in this sequence
+- **Action Clarity**
+  - Clearly describe who performs an action—the user or the system.
+
+**Examples**
 
 | Good | Bad  |
----|---
+|---|---|
+| To receive the notification, enter your name. | Do not enter your name if you do not want to receive the quality notification. |
+
+- **Sequence of Actions**
+  - Describe actions in the order they should be performed.
+
+**Examples**
+
+| Good | Bad  |
+|---|---|
 | Enter the address, then choose Next. | Choose Next if you want to proceed. |
 
-* As much as possible, use the Present Simple Tense.
+### Simplicity
+
+**Easy-to-Understand Language**
+
+- **Present Simple Tense**
+  - Use the Present Simple Tense whenever possible.
+
+**Examples**
 
 | Good | Bad  |
----|---
+|---|---|
 | The account assignment category determines how the system assigns accounts. | The account assignment category will determine how the system assigns accounts. |
 
-* Do not use jargon, slang, or colloquialisms.
-* When you must use an abbreviation, spell out the first occurrence and place the abbreviation in parentheses directly after it.
-* No redundancies – check the text for repetition at different levels.
+- **Avoid Jargon and Slang**
+  - Do not use jargon, slang, or colloquialisms.
 
+- **Abbreviations**
+  - Spell out abbreviations on the first occurrence with the abbreviation in parentheses.
 
+### Usability
 
+**Enhanced Readability**
 
+- **Clear Distinction Between Tech and Common English Words**
+  - Proper nouns and common English words should not be in code style. Names of variables, functions, classes, methods, packages, libraries, and parameters should be in code style.
 
+- **Visuals**
+  - Add visuals such as graphics, screenshots, diagrams, and schemes.
+  - Introduce and explain all visuals and code snippets.
 
+**Consultation**
 
-
-
+- **References**
+  - When in doubt, consult Google, dictionaries, or colleagues to ensure accuracy and clarity.
