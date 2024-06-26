@@ -61,7 +61,7 @@
 
 | Good | Bad  |
 |---|---|
-| To receive the notification, enter your name. | Do not enter your name if you do not want to receive the quality notification. |
+| Click the "Submit" button to send your response. | The response is submitted when you click the "Submit" button. |
 
 - **Sequence of Actions**
   - Describe actions in the order they should be performed.
